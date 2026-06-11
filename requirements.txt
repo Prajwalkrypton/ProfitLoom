@@ -1,0 +1,26 @@
+streamlit==1.43.2
+pandas
+numpy
+scikit-learn
+streamlit-autorefresh
+plotly==5.20.0
+requests==2.32.0
+pydantic
+python-dotenv==1.0.1
+
+# Development and Testing Tools
+pytest==8.3.4
+flake8==7.1.1
+pytest-cov==6.0.0
+
+# FastAPI and Web Framework
+fastapi
+uvicorn==0.32.0
+httpx==0.28.1
+
+# Graph Database and UI
+neo4j==5.20.0
+streamlit-agraph==0.0.45
+
+# Generative AI
+google-generativeai==0.5.4

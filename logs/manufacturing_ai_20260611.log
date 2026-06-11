@@ -1,0 +1,269 @@
+2026-06-11 12:08:15 - client.swe_client - INFO - __init__:27 - SuperwiseAI client initialized with configuration
+2026-06-11 12:08:15 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:08:15 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:08:15 - services.machines_service - INFO - __init__:40 - MachinesService initialized successfully
+2026-06-11 12:08:15 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:08:15 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:08:15 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:08:15 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:08:15 - __main__ - INFO - main:35 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:08:16 - __main__ - INFO - main:68 - Routing to page: dashboard
+2026-06-11 12:08:16 - front_end.dashboard - INFO - show_dashboard_page:71 - Dashboard page started
+2026-06-11 12:08:16 - front_end.dashboard - INFO - show_dashboard_page:84 - Loading machine data from service
+2026-06-11 12:08:16 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:08:16 - utils.data_loader - INFO - load_sensor_data:35 - Loaded 27 sensor data records
+2026-06-11 12:08:16 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:08:16 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:08:16 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:08:16 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:08:17 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:08:17 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 06:38:20 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '9', 'server': 'istio-envoy'}
+2026-06-11 12:08:17 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:08:17 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:08:17 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:08:17 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:08:17 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:08:17 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:08:44 - __main__ - INFO - main:35 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:08:45 - __main__ - INFO - main:35 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:08:45 - __main__ - INFO - main:68 - Routing to page: machines
+2026-06-11 12:08:45 - front_end.machines - INFO - show_machines_page:62 - Machines page started
+2026-06-11 12:08:45 - front_end.machines - INFO - show_machines_page:76 - Loading machine data from API
+2026-06-11 12:08:45 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:08:45 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:08:45 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:08:45 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:08:45 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:08:46 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:08:46 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 06:38:48 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '8', 'server': 'istio-envoy'}
+2026-06-11 12:08:46 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:08:46 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:08:46 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:08:46 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:08:46 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:08:46 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:09:03 - __main__ - INFO - main:35 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:09:03 - __main__ - INFO - main:35 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:09:03 - __main__ - INFO - main:68 - Routing to page: machine_details
+2026-06-11 12:09:03 - front_end.machine_details - INFO - show_machine_details_page:261 - Machine details page started
+2026-06-11 12:09:03 - front_end.machine_details - INFO - show_machine_details_page:274 - Showing details for selected machine: CNC_1
+2026-06-11 12:09:03 - services.machines_service - INFO - get_machine_details:175 - Machine details service method accessed for machine: CNC_1
+2026-06-11 12:09:03 - services.machines_service - INFO - get_machine_details:185 - Found 5 history points for machine CNC_1
+2026-06-11 12:09:03 - services.machines_service - INFO - get_machine_details:225 - Successfully retrieved details for machine CNC_1
+2026-06-11 12:09:03 - utils.data_loader - INFO - load_sensor_data:35 - Loaded 27 sensor data records
+2026-06-11 12:09:30 - __main__ - INFO - main:35 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:09:30 - __main__ - INFO - main:68 - Routing to page: machine_details
+2026-06-11 12:09:30 - front_end.machine_details - INFO - show_machine_details_page:261 - Machine details page started
+2026-06-11 12:09:30 - front_end.machine_details - INFO - show_machine_details_page:274 - Showing details for selected machine: CNC_1
+2026-06-11 12:09:30 - services.machines_service - INFO - get_machine_details:175 - Machine details service method accessed for machine: CNC_1
+2026-06-11 12:09:30 - services.machines_service - INFO - get_machine_details:185 - Found 5 history points for machine CNC_1
+2026-06-11 12:09:30 - services.machines_service - INFO - get_machine_details:225 - Successfully retrieved details for machine CNC_1
+2026-06-11 12:09:31 - services.machines_service - INFO - ask_superwise_ai:244 - Superwise AI ask service method accessed with question: Analyze maintenance records and all sensor data for CNC machine with machine_id as CNC_1 and service...
+2026-06-11 12:09:31 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:09:31 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "Analyze maintenance records and all sensor data for CNC machine with machine_id as CNC_1 and service_notes as Regular maintenance - replaced filters. Please suggest failure rate, predicted days to failure and next recommended service date.",
+  "chat_history": []
+}
+2026-06-11 12:09:32 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:09:32 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 06:39:34 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '2', 'server': 'istio-envoy'}
+2026-06-11 12:09:32 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:09:32 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:09:32 - services.machines_service - INFO - ask_superwise_ai:254 - Superwise AI response received: {'response': 'API returned error: 404', 'error': 'http_error'}
+2026-06-11 12:09:32 - services.machines_service - INFO - ask_superwise_ai:260 - Superwise AI ask request completed successfully
+2026-06-11 12:46:46 - client.swe_client - INFO - __init__:27 - SuperwiseAI client initialized with configuration
+2026-06-11 12:46:46 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:46:46 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:46:46 - services.machines_service - INFO - __init__:40 - MachinesService initialized successfully
+2026-06-11 12:46:46 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:46:47 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:46:47 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:46:47 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:49:54 - client.swe_client - INFO - __init__:27 - SuperwiseAI client initialized with configuration
+2026-06-11 12:49:54 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:49:54 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:49:54 - services.machines_service - INFO - __init__:40 - MachinesService initialized successfully
+2026-06-11 12:49:54 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:49:54 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:49:54 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:49:54 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:56:23 - client.swe_client - INFO - __init__:27 - SuperwiseAI client initialized with configuration
+2026-06-11 12:56:23 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:56:23 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:56:23 - services.machines_service - INFO - __init__:40 - MachinesService initialized successfully
+2026-06-11 12:56:23 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:56:23 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:56:23 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 12:56:23 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 12:56:27 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:56:27 - __main__ - INFO - main:73 - Routing to page: dashboard
+2026-06-11 12:56:27 - front_end.dashboard - INFO - show_dashboard_page:71 - Dashboard page started
+2026-06-11 12:56:27 - front_end.dashboard - INFO - show_dashboard_page:84 - Loading machine data from service
+2026-06-11 12:56:27 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:56:27 - utils.data_loader - INFO - load_sensor_data:35 - Loaded 27 sensor data records
+2026-06-11 12:56:27 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:56:27 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:56:27 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:56:27 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:56:33 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:56:33 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 07:26:35 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '1', 'server': 'istio-envoy'}
+2026-06-11 12:56:33 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:56:33 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:56:33 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:56:33 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:56:33 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:56:33 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:57:57 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:57:58 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:57:58 - __main__ - INFO - main:73 - Routing to page: executive_dashboard
+2026-06-11 12:57:58 - front_end.executive_dashboard - INFO - show_executive_dashboard:11 - Executive Dashboard page started
+2026-06-11 12:57:58 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:57:58 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:57:58 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:57:58 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:57:58 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:58:00 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:58:00 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 07:28:02 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '9', 'server': 'istio-envoy'}
+2026-06-11 12:58:00 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:00 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:58:00 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:00 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:58:00 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:58:00 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:58:37 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:58:37 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:58:37 - __main__ - INFO - main:73 - Routing to page: cfo_dashboard
+2026-06-11 12:58:37 - front_end.cfo_dashboard - INFO - show_cfo_dashboard:11 - CFO Dashboard page started
+2026-06-11 12:58:37 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:58:37 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:58:37 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:37 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:37 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:58:39 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:58:39 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 07:28:42 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '4', 'server': 'istio-envoy'}
+2026-06-11 12:58:39 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:39 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:58:39 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:39 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:58:39 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:58:39 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:58:47 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:58:47 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:58:47 - __main__ - INFO - main:73 - Routing to page: graph_explorer
+2026-06-11 12:58:47 - front_end.graph_explorer - INFO - show_graph_explorer:11 - Graph Explorer page started
+2026-06-11 12:58:47 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:58:47 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:58:47 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:47 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:47 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:58:49 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:58:49 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 07:28:52 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '5', 'server': 'istio-envoy'}
+2026-06-11 12:58:49 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:49 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:58:49 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:49 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:58:49 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:58:49 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:58:49 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:58:49 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:58:49 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:49 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:49 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:58:51 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:58:51 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 07:28:53 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '6', 'server': 'istio-envoy'}
+2026-06-11 12:58:51 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:58:51 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:58:51 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:58:51 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:58:51 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:58:51 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 12:59:20 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:59:20 - __main__ - INFO - main:39 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 12:59:20 - __main__ - INFO - main:73 - Routing to page: machines
+2026-06-11 12:59:20 - front_end.machines - INFO - show_machines_page:62 - Machines page started
+2026-06-11 12:59:20 - front_end.machines - INFO - show_machines_page:76 - Loading machine data from API
+2026-06-11 12:59:20 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 12:59:21 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 12:59:21 - client.swe_client - INFO - _analyze_multiple_machines:170 - Analyzing 7 machines in batch: ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:59:21 - client.swe_client - INFO - ask_question:49 - Sending request to Superwise AI: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:59:21 - client.swe_client - INFO - ask_question:50 - Payload: {
+  "input": "\n        Analyze the maintenance records and all sensor data for the CNC machines with machine_ids \"CNC_1\", \"CNC_2\", \"CNC_3\", \"CNC_4\", \"CNC_5\", \"CNC_6\", \"CNC_7\" and provide the Failure Risk Assessment. \n        The response must be in the following format: machine_id: <risk value> and no more details. \n        The risk value must be only one of the following values: High, Medium, or Low.\n        ",
+  "chat_history": []
+}
+2026-06-11 12:59:22 - client.swe_client - INFO - ask_question:59 - Response status: 404
+2026-06-11 12:59:22 - client.swe_client - INFO - ask_question:60 - Response headers: {'access-control-allow-origin': '*', 'content-length': '85', 'content-type': 'application/json; charset=utf-8', 'date': 'Thu, 11 Jun 2026 07:29:25 GMT', 'etag': 'W/"55-pNSkFXqsI2P0z6Vjx/RinpeDvz8"', 'x-powered-by': 'Express', 'x-envoy-upstream-service-time': '9', 'server': 'istio-envoy'}
+2026-06-11 12:59:22 - client.swe_client - ERROR - ask_question:82 - Superwise AI API HTTP error: 404 Client Error: Not Found for url: https://api.superwise.ai/v1/app-worker//v1/ask
+2026-06-11 12:59:22 - client.swe_client - ERROR - ask_question:83 - Response content: {"statusCode":404,"message":"Cannot POST /v1/app-worker//v1/ask","error":"Not Found"}
+2026-06-11 12:59:22 - client.swe_client - WARNING - _analyze_multiple_machines:175 - Superwise AI returned error, using fallback analysis for machines ['CNC_1', 'CNC_2', 'CNC_3', 'CNC_4', 'CNC_5', 'CNC_6', 'CNC_7']
+2026-06-11 12:59:22 - client.swe_client - WARNING - _get_fallback_batch_analysis:269 - Using fallback analysis for 7 machines due to Superwise AI unavailability
+2026-06-11 12:59:22 - services.machines_service - INFO - get_machines:119 - Superwise AI batch analysis successful for all 7 machines
+2026-06-11 12:59:22 - services.machines_service - INFO - get_machines:166 - Successfully processed 7 machines - Superwise AI: 7, Fallback: 0
+2026-06-11 13:28:04 - client.swe_client - INFO - __init__:27 - SuperwiseAI client initialized with configuration
+2026-06-11 13:28:04 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 13:28:07 - utils.predictor - INFO - __init__:33 - Successfully loaded RandomForest maintenance model
+2026-06-11 13:28:07 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 13:28:07 - services.machines_service - INFO - __init__:40 - MachinesService initialized successfully
+2026-06-11 13:28:07 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 13:28:07 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 13:28:07 - utils.predictor - INFO - __init__:24 - MaintenancePredictor initialized with configuration thresholds
+2026-06-11 13:28:07 - utils.predictor - INFO - __init__:33 - Successfully loaded RandomForest maintenance model
+2026-06-11 13:28:07 - utils.data_loader - INFO - __init__:25 - DataLoader initialized with data directory: synthetic-data
+2026-06-11 13:28:10 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:28:10 - __main__ - INFO - main:84 - Routing to page: dashboard
+2026-06-11 13:28:10 - front_end.dashboard - INFO - show_dashboard_page:71 - Dashboard page started
+2026-06-11 13:28:10 - front_end.dashboard - INFO - show_dashboard_page:84 - Loading machine data from service
+2026-06-11 13:28:10 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 13:28:10 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 13:28:11 - services.machines_service - INFO - get_machines:137 - Successfully processed 7 machines using local predictive engine.
+2026-06-11 13:28:45 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:28:46 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:28:46 - __main__ - INFO - main:84 - Routing to page: executive_dashboard
+2026-06-11 13:28:46 - front_end.executive_dashboard - INFO - show_executive_dashboard:11 - Executive Dashboard page started
+2026-06-11 13:28:46 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 13:28:46 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 13:28:46 - services.machines_service - INFO - get_machines:137 - Successfully processed 7 machines using local predictive engine.
+2026-06-11 13:29:51 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:29:51 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:29:51 - __main__ - INFO - main:84 - Routing to page: cfo_dashboard
+2026-06-11 13:29:51 - front_end.cfo_dashboard - INFO - show_cfo_dashboard:11 - CFO Dashboard page started
+2026-06-11 13:29:51 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 13:29:51 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 13:29:51 - services.machines_service - INFO - get_machines:137 - Successfully processed 7 machines using local predictive engine.
+2026-06-11 13:30:17 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:30:17 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:30:17 - __main__ - INFO - main:84 - Routing to page: graph_explorer
+2026-06-11 13:30:17 - front_end.graph_explorer - INFO - show_graph_explorer:11 - Graph Explorer page started
+2026-06-11 13:30:17 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 13:30:17 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 13:30:17 - services.machines_service - INFO - get_machines:137 - Successfully processed 7 machines using local predictive engine.
+2026-06-11 13:30:17 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 13:30:18 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 13:30:18 - services.machines_service - INFO - get_machines:137 - Successfully processed 7 machines using local predictive engine.
+2026-06-11 13:30:23 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:30:24 - __main__ - INFO - main:40 - === Manufacturing AI Dashboard Application Started ===
+2026-06-11 13:30:24 - __main__ - INFO - main:84 - Routing to page: machines
+2026-06-11 13:30:24 - front_end.machines - INFO - show_machines_page:62 - Machines page started
+2026-06-11 13:30:24 - front_end.machines - INFO - show_machines_page:76 - Loading machine data from API
+2026-06-11 13:30:24 - services.machines_service - INFO - get_machines:96 - Machines service method accessed
+2026-06-11 13:30:24 - services.machines_service - INFO - get_machines:100 - Loaded sensor data for 7 machines
+2026-06-11 13:30:24 - services.machines_service - INFO - get_machines:137 - Successfully processed 7 machines using local predictive engine.
